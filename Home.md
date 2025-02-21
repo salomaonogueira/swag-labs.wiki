@@ -63,7 +63,7 @@ robot -d results tests/login.robot
 ▶️ Rodar os testes no GitHub Actions
 Os testes são executados automaticamente via GitHub Actions sempre que houver um push na branch main.
 
-### 📋 4. Cenários de Teste
+#### 📋 4. Cenários de Teste
 Aqui estão os principais cenários de teste implementados:
 
 ## 1. Login com sucesso
